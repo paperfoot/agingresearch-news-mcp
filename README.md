@@ -1,5 +1,7 @@
 # AgingResearch.News MCP server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-paperfoot-agingresearch-news-mcp-1fd86253/badge.svg)](https://www.tensorblock.co/mcp/servers/github-paperfoot-agingresearch-news-mcp-1fd86253)
+
 <img src="https://agingresearch.news/logo.png" alt="AgingResearch.News" width="96" height="96">
 
 Every new aging paper, read the minute it lands and judged on what its own work shows. Ask Claude, ChatGPT, Cursor, VS Code or any MCP client about a drug, a gene, an aging clock or a trial, and get answers that cite the papers.
